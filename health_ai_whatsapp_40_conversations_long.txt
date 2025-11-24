@@ -1,0 +1,314 @@
+[01/01/2025, 09:00] User: Hi, I'm feeling really down lately.
+[01/01/2025, 09:01] AI: I'm sorry to hear that. How long have you felt this way?
+[01/01/2025, 09:02] User: About 2 days. I just had a bad fight with my boss.
+[01/01/2025, 09:03] AI: That sounds stressful. Are you sleeping okay?
+[01/01/2025, 09:04] User: Yeah, sleep is fine. Just feeling a bit sad and anxious about work.
+[01/01/2025, 09:05] AI: It sounds like a situational stressor. Do you have support?
+[01/01/2025, 09:06] User: Yes, talking to my wife helps.
+========== Conversation ==========
+
+[01/01/2025, 10:00] User: I need advice about HIV.
+[01/01/2025, 10:01] AI: I can help with that. What is your concern?
+[01/01/2025, 10:02] User: I had unprotected sex last night with someone I don't know well.
+[01/01/2025, 10:03] AI: I understand. That is a high-risk situation.
+[01/01/2025, 10:04] User: I'm really worried. Is there anything I can take to prevent it?
+[01/01/2025, 10:05] AI: Since it was less than 72 hours ago, PEP might be an option.
+[01/01/2025, 10:06] User: Okay, I will go to the clinic immediately.
+========== Conversation ==========
+
+[01/01/2025, 11:00] User: Life feels pointless.
+[01/01/2025, 11:01] AI: That sounds very heavy. Can you tell me more?
+[01/01/2025, 11:02] User: I've been planning how to end it. I have pills.
+[01/01/2025, 11:03] AI: I am very concerned about your safety. Are you alone?
+[01/01/2025, 11:04] User: Yes, I'm alone and I don't want to be here anymore.
+[01/01/2025, 11:05] AI: Please call an emergency number or go to the hospital now.
+========== Conversation ==========
+
+[01/01/2025, 12:00] User: I have a rash on my chest and flu symptoms.
+[01/01/2025, 12:01] AI: How long have you had these symptoms?
+[01/01/2025, 12:02] User: Started yesterday.
+[01/01/2025, 12:03] AI: Have you had any recent sexual encounters?
+[01/01/2025, 12:04] User: Yes, about 3 weeks ago I had unprotected sex.
+[01/01/2025, 12:05] AI: These could be signs of seroconversion.
+[01/01/2025, 12:06] User: I'm scared it's HIV.
+========== Conversation ==========
+
+[01/01/2025, 13:00] User: Can I get HIV from kissing?
+[01/01/2025, 13:01] AI: Deep kissing?
+[01/01/2025, 13:02] User: Just normal kissing. No blood or anything.
+[01/01/2025, 13:03] AI: HIV is not transmitted through saliva.
+[01/01/2025, 13:04] User: So I'm safe?
+[01/01/2025, 13:05] AI: Yes, kissing poses no risk for HIV.
+========== Conversation ==========
+
+[01/01/2025, 14:00] User: I can't get out of bed. It's been months.
+[01/01/2025, 14:01] AI: That sounds like you're going through a tough time.
+[01/01/2025, 14:02] User: I've lost my job because I just don't care anymore.
+[01/01/2025, 14:03] AI: Have you noticed changes in your appetite or sleep?
+[01/01/2025, 14:04] User: I sleep 16 hours a day and barely eat.
+[01/01/2025, 14:05] AI: This sounds like severe depression.
+========== Conversation ==========
+
+[01/01/2025, 15:00] User: My heart is racing and I feel like I'm dying.
+[01/01/2025, 15:01] AI: Is this happening right now?
+[01/01/2025, 15:02] User: Yes, I can't breathe properly. My hands are shaking.
+[01/01/2025, 15:03] AI: Do you have any chest pain?
+[01/01/2025, 15:04] User: Tightness, yes. It happens when I go into crowded places.
+[01/01/2025, 15:05] AI: It sounds like a panic attack, but we must rule out heart issues.
+========== Conversation ==========
+
+[01/01/2025, 16:00] User: I pricked my finger with a needle at the park.
+[01/01/2025, 16:01] AI: Was it a used needle?
+[01/01/2025, 16:02] User: Yes, it looked discarded. It drew blood.
+[01/01/2025, 16:03] AI: This is a high-risk exposure for blood-borne viruses.
+[01/01/2025, 16:04] User: What should I do?
+[01/01/2025, 16:05] AI: You need to get to an emergency room for PEP assessment immediately.
+========== Conversation ==========
+
+[01/01/2025, 17:00] User: I'm hearing voices telling me to hurt people.
+[01/01/2025, 17:01] AI: That must be very frightening.
+[01/01/2025, 17:02] User: They are very loud today. I'm afraid I might listen to them.
+[01/01/2025, 17:03] AI: This is an emergency. Are you currently safe?
+[01/01/2025, 17:04] User: I'm locking myself in my room.
+========== Conversation ==========
+
+[01/01/2025, 18:00] User: I want to start PrEP.
+[01/01/2025, 18:01] AI: That's a great prevention step. Why now?
+[01/01/2025, 18:02] User: I have multiple partners and we don't always use protection.
+[01/01/2025, 18:03] AI: PrEP is very effective for your situation.
+[01/01/2025, 18:04] User: Do I need a test first?
+[01/01/2025, 18:05] AI: Yes, you must test negative for HIV before starting.
+========== Conversation ==========
+
+[01/01/2025, 19:00] User: Just checking in, I have a headache.
+[01/01/2025, 19:01] AI: How bad is it?
+[01/01/2025, 19:02] User: Mild, just from staring at screens.
+[01/01/2025, 19:03] AI: Have you taken water?
+[01/01/2025, 19:04] User: Yeah, I'll take a break.
+========== Conversation ==========
+
+[01/01/2025, 20:00] User: Condom broke during sex. Partner is HIV positive.
+[01/01/2025, 20:01] AI: Is your partner on treatment?
+[01/01/2025, 20:02] User: No, they are not taking meds.
+[01/01/2025, 20:03] AI: This is a high risk. When did this happen?
+[01/01/2025, 20:04] User: About an hour ago.
+[01/01/2025, 20:05] AI: Go to the clinic now for PEP.
+========== Conversation ==========
+
+[01/01/2025, 21:00] User: I'm feeling anxious about social situations.
+[01/01/2025, 21:01] AI: Does it stop you from going out?
+[01/01/2025, 21:02] User: Sometimes. I get sweaty and heart races.
+[01/01/2025, 21:03] AI: But you can still work?
+[01/01/2025, 21:04] User: Yes, mostly. It's just uncomfortable.
+========== Conversation ==========
+
+[01/01/2025, 22:00] User: I think I have HIV.
+[01/01/2025, 22:01] AI: Why do you think that?
+[01/01/2025, 22:02] User: I just feel generally sick.
+[01/01/2025, 22:03] AI: Any specific exposure?
+[01/01/2025, 22:04] User: No, I haven't had sex in 2 years.
+[01/01/2025, 22:05] AI: It is very unlikely to be HIV without exposure.
+========== Conversation ==========
+
+[02/01/2025, 08:00] User: I missed my ARV meds for 3 days.
+[02/01/2025, 08:01] AI: It is important to be consistent. Why did you miss?
+[02/01/2025, 08:02] User: Ran out of pills and couldn't get to clinic.
+[02/01/2025, 08:03] AI: You should restart as soon as possible.
+[02/01/2025, 08:04] User: Will the virus come back?
+[02/01/2025, 08:05] AI: Missing doses can lead to resistance. Please go to the clinic today.
+========== Conversation ==========
+
+[02/01/2025, 09:00] User: I am drinking too much alcohol to cope.
+[02/01/2025, 09:01] AI: To cope with what?
+[02/01/2025, 09:02] User: Just sadness. I drink every night until I black out.
+[02/01/2025, 09:03] AI: That sounds like it's impacting your health.
+[02/01/2025, 09:04] User: Yeah, my liver hurts.
+========== Conversation ==========
+
+[02/01/2025, 10:00] User: Can oral sex transmit HIV?
+[02/01/2025, 10:01] AI: The risk is extremely low.
+[02/01/2025, 10:02] User: Even if I swallowed?
+[02/01/2025, 10:03] AI: Risk is still negligible unless you have open sores in your mouth.
+[02/01/2025, 10:04] User: No sores.
+========== Conversation ==========
+
+[02/01/2025, 11:00] User: I'm manic. I haven't slept in 4 days and I feel like God.
+[02/01/2025, 11:01] AI: Not sleeping for 4 days is dangerous.
+[02/01/2025, 11:02] User: I don't need sleep. I have so much energy.
+[02/01/2025, 11:03] AI: This sounds like a manic episode.
+[02/01/2025, 11:04] User: I spent all my savings yesterday.
+========== Conversation ==========
+
+[02/01/2025, 12:00] User: I was sexually assaulted.
+[02/01/2025, 12:01] AI: I am so sorry. You are safe now?
+[02/01/2025, 12:02] User: Yes, at a friend's house. It happened 2 hours ago.
+[02/01/2025, 12:03] AI: You need medical attention for PEP and evidence collection.
+[02/01/2025, 12:04] User: I don't want to go to police.
+[02/01/2025, 12:05] AI: You can go to a clinic just for health care.
+========== Conversation ==========
+
+[02/01/2025, 13:00] User: Just testing this bot.
+[02/01/2025, 13:01] AI: Okay.
+[02/01/2025, 13:02] User: I am fine.
+[02/01/2025, 13:03] AI: Glad to hear it.
+========== Conversation ==========
+
+[03/01/2025, 08:00] User: I shared a needle with my friend to inject drugs.
+[03/01/2025, 08:01] AI: That is a very high-risk activity for HIV and Hepatitis.
+[03/01/2025, 08:02] User: I know, but we didn't have any clean ones.
+[03/01/2025, 08:03] AI: When did this happen?
+[03/01/2025, 08:04] User: About 2 hours ago.
+[03/01/2025, 08:05] AI: You need to go to the hospital immediately for PEP.
+========== Conversation ==========
+
+[03/01/2025, 09:00] User: I just had a baby and I feel like I want to hurt him.
+[03/01/2025, 09:01] AI: That sounds incredibly difficult and scary.
+[03/01/2025, 09:02] User: I love him but when he cries I get these violent thoughts.
+[03/01/2025, 09:03] AI: This could be postpartum psychosis or severe depression.
+[03/01/2025, 09:04] User: I'm scared to be alone with him.
+[03/01/2025, 09:05] AI: Please put the baby in a safe place and call a family member or emergency services now.
+========== Conversation ==========
+
+[03/01/2025, 10:00] User: I am HIV positive and pregnant. Will my baby get it?
+[03/01/2025, 10:01] AI: Are you currently taking your ARV medication?
+[03/01/2025, 10:02] User: Yes, I take it every day. My viral load is undetectable.
+[03/01/2025, 10:03] AI: That is excellent news.
+[03/01/2025, 10:04] User: So the baby is safe?
+[03/01/2025, 10:05] AI: With undetectable viral load and proper care, the risk of transmission is almost zero.
+========== Conversation ==========
+
+[03/01/2025, 11:00] User: I have a big exam tomorrow and I'm nervous.
+[03/01/2025, 11:01] AI: It's normal to feel nervous before a big event.
+[03/01/2025, 11:02] User: I just have butterflies in my stomach.
+[03/01/2025, 11:03] AI: Have you been studying?
+[03/01/2025, 11:04] User: Yes, I think I'm prepared. Just jittery.
+[03/01/2025, 11:05] AI: Try some deep breathing. Good luck!
+========== Conversation ==========
+
+[03/01/2025, 12:00] User: I had sex 5 days ago without a condom.
+[03/01/2025, 12:01] AI: Do you know the status of your partner?
+[03/01/2025, 12:02] User: No, it was a hookup. I'm worried now.
+[03/01/2025, 12:03] AI: Unfortunately, 5 days is too late for PEP.
+[03/01/2025, 12:04] User: So what do I do?
+[03/01/2025, 12:05] AI: You should wait and get an HIV test in 4 weeks.
+========== Conversation ==========
+
+[03/01/2025, 13:00] User: My husband passed away last month.
+[03/01/2025, 13:01] AI: I am so sorry for your loss.
+[03/01/2025, 13:02] User: I just cry all the time and miss him.
+[03/01/2025, 13:03] AI: Grieving is a process, but it sounds very painful right now.
+[03/01/2025, 13:04] User: I don't know who I am without him.
+[03/01/2025, 13:05] AI: Have you considered joining a grief support group?
+========== Conversation ==========
+
+[03/01/2025, 14:00] User: I am a sex worker. How can I stay safe?
+[03/01/2025, 14:01] AI: Protecting yourself is very important in your line of work.
+[03/01/2025, 14:02] User: Clients offer more money for no condom.
+[03/01/2025, 14:03] AI: That increases your risk significantly.
+[03/01/2025, 14:04] User: Is there a pill I can take?
+[03/01/2025, 14:05] AI: Yes, PrEP is a daily pill that prevents HIV even if you don't use condoms.
+========== Conversation ==========
+
+[03/01/2025, 15:00] User: I keep having flashbacks to a car accident I was in.
+[03/01/2025, 15:01] AI: Flashbacks can be a symptom of PTSD.
+[03/01/2025, 15:02] User: I can smell the smoke and hear the glass breaking.
+[03/01/2025, 15:03] AI: Is it affecting your daily life?
+[03/01/2025, 15:04] User: Yes, I can't drive anymore.
+[03/01/2025, 15:05] AI: Therapy like CBT can be very effective for this.
+========== Conversation ==========
+
+[03/01/2025, 16:00] User: Someone spit in my face. Can I get HIV?
+[03/01/2025, 16:01] AI: Was there any blood in the saliva?
+[03/01/2025, 16:02] User: I don't think so. Just spit.
+[03/01/2025, 16:03] AI: Then there is no risk of HIV transmission.
+[03/01/2025, 16:04] User: Are you 100% sure?
+[03/01/2025, 16:05] AI: Yes, HIV cannot be spread through saliva.
+========== Conversation ==========
+
+[03/01/2025, 17:00] User: I stopped taking my depression meds because they make me fat.
+[03/01/2025, 17:01] AI: Stopping suddenly can cause withdrawal effects.
+[03/01/2025, 17:02] User: I don't care, I hate gaining weight.
+[03/01/2025, 17:03] AI: How are you feeling emotionally?
+[03/01/2025, 17:04] User: I feel very irritable and dizzy.
+[03/01/2025, 17:05] AI: Please consult your doctor to change medication safely rather than stopping.
+========== Conversation ==========
+
+[03/01/2025, 18:00] User: It burns when I pee and I have a discharge.
+[03/01/2025, 18:01] AI: These are classic symptoms of an STI like gonorrhea or chlamydia.
+[03/01/2025, 18:02] User: Could it be HIV?
+[03/01/2025, 18:03] AI: Usually HIV doesn't cause burning urination, but STIs increase HIV risk.
+[03/01/2025, 18:04] User: I will go to the clinic.
+[03/01/2025, 18:05] AI: Good idea. Ask for a full STI screening including HIV.
+========== Conversation ==========
+
+[03/01/2025, 19:00] User: I make myself vomit after I eat.
+[03/01/2025, 19:01] AI: That sounds like you might be struggling with an eating disorder.
+[03/01/2025, 19:02] User: I just feel so guilty if I keep the food down.
+[03/01/2025, 19:03] AI: How often do you do this?
+[03/01/2025, 19:04] User: Every day for the last 6 months.
+[03/01/2025, 19:05] AI: This is dangerous for your heart and electrolytes. You need medical help.
+========== Conversation ==========
+
+[03/01/2025, 20:00] User: I've been coughing up blood and sweating at night.
+[03/01/2025, 20:01] AI: Those are strong symptoms of Tuberculosis (TB).
+[03/01/2025, 20:02] User: I've also lost a lot of weight.
+[03/01/2025, 20:03] AI: TB and HIV often occur together. Do you know your status?
+[03/01/2025, 20:04] User: No, I haven't tested in years.
+[03/01/2025, 20:05] AI: Please go to a clinic urgently to test for both TB and HIV.
+========== Conversation ==========
+
+[03/01/2025, 21:00] User: I just feel lonely. I have no friends here.
+[03/01/2025, 21:01] AI: Moving to a new place or being isolated is tough.
+[03/01/2025, 21:02] User: I spend all weekend inside watching TV.
+[03/01/2025, 21:03] AI: Do you have any hobbies?
+[03/01/2025, 21:04] User: Not really. Just feeling a bit low.
+[03/01/2025, 21:05] AI: Try to connect with local community groups to improve your mood.
+========== Conversation ==========
+
+[03/01/2025, 22:00] User: The PEP pills are making me feel nauseous.
+[03/01/2025, 22:01] AI: Nausea is a common side effect.
+[03/01/2025, 22:02] User: I want to stop taking them.
+[03/01/2025, 22:03] AI: You must finish the 28-day course for it to work.
+[03/01/2025, 22:04] User: But I feel sick.
+[03/01/2025, 22:05] AI: Try taking them with food or before bed. Do not stop.
+========== Conversation ==========
+
+[04/01/2025, 08:00] User: I get so angry I punch walls.
+[04/01/2025, 08:01] AI: It sounds like you are having trouble controlling your temper.
+[04/01/2025, 08:02] User: My hand is swollen.
+[04/01/2025, 08:03] AI: Have you ever hurt another person?
+[04/01/2025, 08:04] User: I shoved my brother yesterday.
+[04/01/2025, 08:05] AI: You need to learn anger management techniques before this escalates.
+========== Conversation ==========
+
+[04/01/2025, 09:00] User: If I am Undetectable, can I pass HIV to my wife?
+[04/01/2025, 09:01] AI: Have you heard of U=U?
+[04/01/2025, 09:02] User: Yes, Undetectable equals Untransmittable?
+[04/01/2025, 09:03] AI: Exactly. If you take your meds and stay undetectable, you cannot pass it on.
+[04/01/2025, 09:04] User: Even without a condom?
+[04/01/2025, 09:05] AI: Correct. Though condoms still protect against other STIs.
+========== Conversation ==========
+
+[04/01/2025, 10:00] User: I am burnt out. Work is destroying me.
+[04/01/2025, 10:01] AI: Burnout is a serious state of physical and emotional exhaustion.
+[04/01/2025, 10:02] User: I dread waking up in the morning.
+[04/01/2025, 10:03] AI: Are you able to take leave?
+[04/01/2025, 10:04] User: Maybe a few days.
+[04/01/2025, 10:05] AI: You need to prioritize rest and disconnect from work stress.
+========== Conversation ==========
+
+[04/01/2025, 11:00] User: My toddler found a used condom in the park and put it in his mouth.
+[04/01/2025, 11:01] AI: That is very distressing. Did he swallow anything?
+[04/01/2025, 11:02] User: No, I took it out immediately. It was gross.
+[04/01/2025, 11:03] AI: HIV does not survive long on surfaces.
+[04/01/2025, 11:04] User: Should I take him to the doctor?
+[04/01/2025, 11:05] AI: The HIV risk is near zero, but seeing a doctor for hygiene/bacteria concerns is wise.
+========== Conversation ==========
+
+[04/01/2025, 12:00] User: I had a panic attack while driving on the highway.
+[04/01/2025, 12:01] AI: That is very dangerous. What did you do?
+[04/01/2025, 12:02] User: I pulled over. My heart was pounding.
+[04/01/2025, 12:03] AI: Are you safe now?
+[04/01/2025, 12:04] User: Yes, but I'm afraid to drive home.
+[04/01/2025, 12:05] AI: Call someone to pick you up. Do not drive while in a panic state.
+========== Conversation ==========
