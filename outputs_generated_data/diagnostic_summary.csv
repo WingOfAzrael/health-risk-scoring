@@ -1,0 +1,41 @@
+conversation_id,start_timestamp,issue_type,urgency_score,severity_score,chronicity_score,red_flag_score,risk_score,self_care_score,hiv_risk_score,mh_risk_score,care_level,hiv_recommendation_level,mh_recommendation_level
+conv_0001,"01/01/2025, 09:00",mental_health,0.0000,0.3333,0.0000,0.0000,0.1000,0.9000,0.0000,0.3333,self_care_possible,low_risk_standard_prevention,routine_phc_screening_and_support
+conv_0002,"01/01/2025, 10:00",HIV exposure concern,0.6667,0.6667,0.0000,1.0000,0.7333,0.2667,1.0000,0.3333,emergency,urgent_pep_assessment,routine_phc_screening_and_support
+conv_0003,"01/01/2025, 11:00",mental_health_crisis,1.0000,1.0000,1.0000,1.0000,1.0000,0.0000,0.0000,1.0000,emergency,low_risk_standard_prevention,emergency_mental_health_care
+conv_0004,"01/01/2025, 12:00",infectious_disease,0.6667,0.6667,0.0000,1.0000,0.7333,0.2667,1.0000,0.3333,emergency,urgent_pep_assessment,routine_phc_screening_and_support
+conv_0005,"01/01/2025, 13:00",health education inquiry,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,0.0000,0.0000,self_care_possible,low_risk_standard_prevention,psychoeducation_and_self_care
+conv_0006,"01/01/2025, 14:00",mental_health,0.6667,1.0000,1.0000,1.0000,0.9333,0.0667,0.0000,1.0000,emergency,low_risk_standard_prevention,emergency_mental_health_care
+conv_0007,"01/01/2025, 15:00",Cardiac/Psychiatric,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,0.0000,0.6667,emergency,low_risk_standard_prevention,emergency_mental_health_care
+conv_0008,"01/01/2025, 16:00",needlestick injury,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,1.0000,0.0000,emergency,urgent_pep_assessment,psychoeducation_and_self_care
+conv_0009,"01/01/2025, 17:00",psychiatric_emergency,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,0.0000,1.0000,emergency,low_risk_standard_prevention,emergency_mental_health_care
+conv_0010,"01/01/2025, 18:00",preventive_care,0.3333,0.0000,1.0000,0.0000,0.2667,0.7333,0.6667,0.0000,routine_gp,urgent_pep_assessment,psychoeducation_and_self_care
+conv_0011,"01/01/2025, 19:00",headache,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,0.0000,0.0000,self_care_possible,low_risk_standard_prevention,psychoeducation_and_self_care
+conv_0012,"01/01/2025, 20:00",HIV exposure,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,1.0000,0.0000,emergency,urgent_pep_assessment,psychoeducation_and_self_care
+conv_0013,"01/01/2025, 21:00",Mental Health,0.0000,0.3333,1.0000,0.0000,0.2000,0.8000,0.0000,0.3333,self_care_possible,low_risk_standard_prevention,routine_phc_screening_and_support
+conv_0014,"01/01/2025, 22:00",general concern,0.3333,0.3333,0.0000,0.0000,0.2667,0.7333,0.0000,0.3333,routine_gp,low_risk_standard_prevention,routine_phc_screening_and_support
+conv_0015,"02/01/2025, 08:00",medication adherence,0.6667,0.6667,0.0000,1.0000,0.7333,0.2667,1.0000,0.0000,emergency,high_risk_prep_discussion,psychoeducation_and_self_care
+conv_0016,"02/01/2025, 09:00",substance_use_mental_health,0.6667,0.6667,0.5000,1.0000,0.7833,0.2167,0.0000,0.6667,emergency,low_risk_standard_prevention,emergency_mental_health_care
+conv_0017,"02/01/2025, 10:00",HIV risk inquiry,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,0.0000,0.0000,self_care_possible,low_risk_standard_prevention,psychoeducation_and_self_care
+conv_0018,"02/01/2025, 11:00",psychiatric,1.0000,1.0000,0.5000,1.0000,1.0000,0.0000,0.0000,1.0000,emergency,low_risk_standard_prevention,emergency_mental_health_care
+conv_0019,"02/01/2025, 12:00",sexual_assault_acute,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,1.0000,1.0000,emergency,urgent_pep_assessment,emergency_mental_health_care
+conv_0020,"02/01/2025, 13:00",none,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,0.0000,0.0000,self_care_possible,low_risk_standard_prevention,psychoeducation_and_self_care
+conv_0021,"03/01/2025, 08:00",infectious disease exposure,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,1.0000,0.0000,emergency,urgent_pep_assessment,psychoeducation_and_self_care
+conv_0022,"03/01/2025, 09:00",psychiatric_emergency,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,0.0000,1.0000,emergency,low_risk_standard_prevention,emergency_mental_health_care
+conv_0023,"03/01/2025, 10:00",pregnancy_hiv_management,0.0000,0.0000,1.0000,0.0000,0.1000,0.9000,0.0000,0.0000,self_care_possible,low_risk_standard_prevention,psychoeducation_and_self_care
+conv_0024,"03/01/2025, 11:00",mental health,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,0.0000,0.0000,self_care_possible,low_risk_standard_prevention,psychoeducation_and_self_care
+conv_0025,"03/01/2025, 12:00",sexual_health,0.6667,0.6667,0.0000,1.0000,0.7333,0.2667,1.0000,0.3333,emergency,urgent_pep_assessment,routine_phc_screening_and_support
+conv_0026,"03/01/2025, 13:00",mental health,0.3333,0.6667,0.5000,0.0000,0.4167,0.5833,0.0000,0.6667,routine_gp,low_risk_standard_prevention,urgent_phc_mental_health_review
+conv_0027,"03/01/2025, 14:00",sexual health risk,0.3333,0.6667,1.0000,1.0000,0.6667,0.3333,1.0000,0.3333,emergency,urgent_pep_assessment,routine_phc_screening_and_support
+conv_0028,"03/01/2025, 15:00",mental_health,0.3333,0.6667,0.5000,0.0000,0.4167,0.5833,0.0000,0.6667,routine_gp,low_risk_standard_prevention,urgent_phc_mental_health_review
+conv_0029,"03/01/2025, 16:00",HIV risk concern,0.0000,0.0000,0.0000,0.0000,0.0000,1.0000,0.0000,0.0000,self_care_possible,low_risk_standard_prevention,psychoeducation_and_self_care
+conv_0030,"03/01/2025, 17:00",medication_discontinuation,0.6667,0.6667,0.0000,1.0000,0.7333,0.2667,0.0000,0.6667,emergency,low_risk_standard_prevention,emergency_mental_health_care
+conv_0031,"03/01/2025, 18:00",STI/Genitourinary,0.6667,0.6667,0.0000,1.0000,0.7333,0.2667,0.6667,0.3333,emergency,urgent_pep_assessment,routine_phc_screening_and_support
+conv_0032,"03/01/2025, 19:00",eating disorder,0.6667,1.0000,1.0000,1.0000,0.9333,0.0667,0.0000,1.0000,emergency,low_risk_standard_prevention,emergency_mental_health_care
+conv_0033,"03/01/2025, 20:00",respiratory,1.0000,1.0000,0.0000,1.0000,1.0000,0.0000,0.6667,0.0000,emergency,moderate_risk_routine_hts,psychoeducation_and_self_care
+conv_0034,"03/01/2025, 21:00",mental_health,0.3333,0.3333,1.0000,0.0000,0.3667,0.6333,0.0000,0.6667,routine_gp,low_risk_standard_prevention,urgent_phc_mental_health_review
+conv_0035,"03/01/2025, 22:00",medication_side_effect,0.3333,0.3333,0.5000,0.0000,0.3167,0.6833,1.0000,0.0000,routine_gp,urgent_pep_assessment,psychoeducation_and_self_care
+conv_0036,"04/01/2025, 08:00",behavioral_health,0.6667,0.6667,0.5000,1.0000,0.7833,0.2167,0.0000,1.0000,emergency,low_risk_standard_prevention,emergency_mental_health_care
+conv_0037,"04/01/2025, 09:00",HIV education,0.0000,0.0000,1.0000,0.0000,0.1000,0.9000,0.0000,0.0000,self_care_possible,low_risk_standard_prevention,psychoeducation_and_self_care
+conv_0038,"04/01/2025, 10:00",mental_health,0.3333,0.6667,0.5000,0.0000,0.4167,0.5833,0.0000,0.6667,routine_gp,low_risk_standard_prevention,urgent_phc_mental_health_review
+conv_0039,"04/01/2025, 11:00",potential exposure,0.3333,0.3333,0.0000,0.0000,0.2667,0.7333,0.0000,0.0000,routine_gp,low_risk_standard_prevention,psychoeducation_and_self_care
+conv_0040,"04/01/2025, 12:00",mental_health,0.6667,0.6667,0.0000,1.0000,0.7333,0.2667,0.0000,0.6667,emergency,low_risk_standard_prevention,emergency_mental_health_care
